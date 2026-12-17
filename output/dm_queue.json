@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-17T20:49:23.486391+00:00",
+  "count": 14,
+  "messages": [
+    {
+      "id": 1,
+      "handle": "zord4n",
+      "name": "Marko Jurina",
+      "protocol": "Jumper",
+      "chains": "Base and other EVM chains",
+      "channel": "X",
+      "profile_url": "https://x.com/zord4n",
+      "message": "Saw your Dec 16 post about TAU's vault going live on Jumper on Base and the $JUMP checker. When Jumper runs payouts or reward batches across Base and other EVM chains, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for Jumper today.",
+      "status": "queued"
+    },
+    {
+      "id": 2,
+      "handle": "benedettobio",
+      "name": "Benedetto Biondi",
+      "protocol": "Wield by Folks Finance",
+      "chains": "Base and multiple EVM chains",
+      "channel": "X",
+      "profile_url": "https://x.com/benedettobio",
+      "message": "Saw your Dec 16 posts about the Wield Card launch with Visa/Wirex and the 30K+ waitlist. When Wield by Folks Finance runs payouts or reward batches across Base and multiple EVM chains, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for Wield by Folks Finance today.",
+      "status": "queued"
+    },
+    {
+      "id": 3,
+      "handle": "pritrules",
+      "name": "Pritam Dutta",
+      "protocol": "Zoth",
+      "chains": "multiple EVM chains",
+      "channel": "X",
+      "profile_url": "https://x.com/pritrules",
+      "message": "Saw your post about a supplier saying nothing arrived after the blockchain showed confirmed. When Zoth runs payouts or reward batches across multiple EVM chains, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for Zoth today.",
+      "status": "queued"
+    },
+    {
+      "id": 4,
+      "handle": "vik_runa",
+      "name": "Vikram Arun",
+      "protocol": "Superform",
+      "chains": "Base and other EVM chains",
+      "channel": "X",
+      "profile_url": "https://x.com/vik_runa",
+      "message": "Saw your post about DeFi lending rules and the vaults being built on top of them. When Superform runs payouts or reward batches across Base and other EVM chains, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for Superform today.",
+      "status": "queued"
+    },
+    {
+      "id": 5,
+      "handle": "raagulanpathy",
+      "name": "Raagulan Pathy",
+      "protocol": "KAST",
+      "chains": "multiple EVM chains",
+      "channel": "X",
+      "profile_url": "https://x.com/raagulanpathy",
+      "message": "Saw KAST's push to run a global stablecoin neobank and card across 170+ countries. When KAST runs payouts or reward batches across multiple EVM chains, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for KAST today.",
+      "status": "queued"
+    },
+    {
+      "id": 6,
+      "handle": "0xSehaj",
+      "name": "Sehaj",
+      "protocol": "Avantis / Veranta",
+      "chains": "Base and other EVM chains",
+      "channel": "X",
+      "profile_url": "https://x.com/0xSehaj",
+      "message": "Saw your Dec 12 post on equities on Veranta and the AVNT buyback and burn. When Avantis / Veranta runs payouts or reward batches across Base and other EVM chains, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for Avantis / Veranta today.",
+      "status": "queued"
+    },
+    {
+      "id": 7,
+      "handle": "edison0xyz",
+      "name": "Edison Lim",
+      "protocol": "Based",
+      "chains": "Base and other EVM chains",
+      "channel": "X",
+      "profile_url": "https://x.com/edison0xyz",
+      "message": "Saw your work rebuilding Based AI as the central hub for trading on Based. When Based runs payouts or reward batches across Base and other EVM chains, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for Based today.",
+      "status": "queued"
+    },
+    {
+      "id": 8,
+      "handle": "alexlaprade",
+      "name": "Alex LaPrade",
+      "protocol": "Rainbow",
+      "chains": "multiple EVM chains",
+      "channel": "X",
+      "profile_url": "https://x.com/alexlaprade",
+      "message": "Saw your Dec 14 post about earning TSLA, AAPL or WMT back on card purchases. When Rainbow runs payouts or reward batches across multiple EVM chains, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for Rainbow today.",
+      "status": "queued"
+    },
+    {
+      "id": 9,
+      "handle": "jaibhavnani",
+      "name": "Jai Bhavnani",
+      "protocol": "Royco / Waymont",
+      "chains": "multiple EVM chains",
+      "channel": "X",
+      "profile_url": "https://x.com/jaibhavnani",
+      "message": "Saw your post about Royco as an always-on buy-side liquidity pool for credit. When Royco / Waymont runs payouts or reward batches across multiple EVM chains, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for Royco / Waymont today.",
+      "status": "queued"
+    },
+    {
+      "id": 10,
+      "handle": "shepelt",
+      "name": "shepelt",
+      "protocol": "HPPLite",
+      "chains": "Base and Arbitrum",
+      "channel": "GitHub",
+      "profile_url": "https://github.com/hpp-io/hpplite/issues/433",
+      "message": "Saw issue #433 on Base's L1 data fee adding 18-23% to large relay calls. When HPPLite runs payouts or reward batches across Base and Arbitrum, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for HPPLite today.",
+      "status": "queued"
+    },
+    {
+      "id": 11,
+      "handle": "1inch",
+      "name": "Sergej Kunz",
+      "protocol": "1inch",
+      "chains": "Ethereum, Base, Arbitrum and BNB",
+      "channel": "X",
+      "profile_url": "https://x.com/deacix",
+      "message": "Saw 1inch's cross-chain routing and limit-order payouts across EVM networks. When 1inch runs payouts or reward batches across Ethereum, Base, Arbitrum and BNB, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for 1inch today.",
+      "status": "queued"
+    },
+    {
+      "id": 12,
+      "handle": "sablier",
+      "name": "Paul Berg",
+      "protocol": "Sablier",
+      "chains": "Ethereum, Base, Arbitrum and Optimism",
+      "channel": "X",
+      "profile_url": "https://x.com/PaulRBerg",
+      "message": "Saw Sablier's streaming payroll and token distribution workflows across chains. When Sablier runs payouts or reward batches across Ethereum, Base, Arbitrum and Optimism, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for Sablier today.",
+      "status": "queued"
+    },
+    {
+      "id": 13,
+      "handle": "request",
+      "name": "Christophe",
+      "protocol": "Request Finance",
+      "chains": "Ethereum, Base, Arbitrum and Polygon",
+      "channel": "X",
+      "profile_url": "https://x.com/RequestFinance",
+      "message": "Saw crypto invoicing and payroll payouts through Request Finance. When Request Finance runs payouts or reward batches across Ethereum, Base, Arbitrum and Polygon, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for Request Finance today.",
+      "status": "queued"
+    },
+    {
+      "id": 14,
+      "handle": "superfluid",
+      "name": "Francesco Renzi",
+      "protocol": "Superfluid",
+      "chains": "Ethereum, Base, Arbitrum and Optimism",
+      "channel": "X",
+      "profile_url": "https://x.com/francesco_renzi",
+      "message": "Saw Superfluid's streaming payments and token distributions across EVM chains. When Superfluid runs payouts or reward batches across Ethereum, Base, Arbitrum and Optimism, is your team still handling one network at a time? I built TX Engine, an open-source API that sends one JSON batch across 8 EVM chains with per-transfer tx hashes and automatic RPC failover, and I can run a 3-transfer test for Superfluid today.",
+      "status": "queued"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+zord4n|Marko Jurina|Jumper|Base and other EVM chains|your Dec 16 post about TAU's vault going live on Jumper on Base and the $JUMP checker|X|https://x.com/zord4n
+benedettobio|Benedetto Biondi|Wield by Folks Finance|Base and multiple EVM chains|your Dec 16 posts about the Wield Card launch with Visa/Wirex and the 30K+ waitlist|X|https://x.com/benedettobio
+pritrules|Pritam Dutta|Zoth|multiple EVM chains|your post about a supplier saying nothing arrived after the blockchain showed confirmed|X|https://x.com/pritrules
+vik_runa|Vikram Arun|Superform|Base and other EVM chains|your post about DeFi lending rules and the vaults being built on top of them|X|https://x.com/vik_runa
+raagulanpathy|Raagulan Pathy|KAST|multiple EVM chains|KAST's push to run a global stablecoin neobank and card across 170+ countries|X|https://x.com/raagulanpathy
+0xSehaj|Sehaj|Avantis / Veranta|Base and other EVM chains|your Dec 12 post on equities on Veranta and the AVNT buyback and burn|X|https://x.com/0xSehaj
+edison0xyz|Edison Lim|Based|Base and other EVM chains|your work rebuilding Based AI as the central hub for trading on Based|X|https://x.com/edison0xyz
+alexlaprade|Alex LaPrade|Rainbow|multiple EVM chains|your Dec 14 post about earning TSLA, AAPL or WMT back on card purchases|X|https://x.com/alexlaprade
+jaibhavnani|Jai Bhavnani|Royco / Waymont|multiple EVM chains|your post about Royco as an always-on buy-side liquidity pool for credit|X|https://x.com/jaibhavnani
+shepelt|shepelt|HPPLite|Base and Arbitrum|issue #433 on Base's L1 data fee adding 18-23% to large relay calls|GitHub|https://github.com/hpp-io/hpplite/issues/433
+1inch|Sergej Kunz|1inch|Ethereum, Base, Arbitrum and BNB|1inch's cross-chain routing and limit-order payouts across EVM networks|X|https://x.com/deacix
+sablier|Paul Berg|Sablier|Ethereum, Base, Arbitrum and Optimism|Sablier's streaming payroll and token distribution workflows across chains|X|https://x.com/PaulRBerg
+request|Christophe|Request Finance|Ethereum, Base, Arbitrum and Polygon|crypto invoicing and payroll payouts through Request Finance|X|https://x.com/RequestFinance
+superfluid|Francesco Renzi|Superfluid|Ethereum, Base, Arbitrum and Optimism|Superfluid's streaming payments and token distributions across EVM chains|X|https://x.com/francesco_renzi
