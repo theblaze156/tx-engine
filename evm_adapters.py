@@ -121,9 +121,9 @@ class BaseEVMAdapter(NetworkAdapter):
                     "eth_getTransactionCount", [tx.sender, "pending"]
                 ), 16
             )
-            nonce = chain_n + 1
+            nonce = chain_n
         except Exception:
-            nonce = tx.payload.get("nonce", 0) + 1
+            nonce = tx.payload.get("nonce", 0)
         
         tx.payload["nonce"] = nonce
         
