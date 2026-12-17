@@ -37,6 +37,7 @@ WALLET = "0x7e3141Ff10DA06d90Cef4DB27b4D024d202bda15"
 TX_ENGINE_API = os.environ.get("TX_ENGINE_API", "http://localhost:8080")
 TX_ENGINE_DB = Path(os.environ.get("TX_ENGINE_DB", "/root/tx_engine/tx_engine.db"))
 BOT_DB = Path(os.environ.get("AUTO_PROFIT_DB", str(Path(__file__).resolve().parent / "auto_profit.db")))
+REPORT_PATH = Path(os.environ.get("PROFIT_REPORT", str(Path(__file__).resolve().parent / "profit_report.json")))
 
 CHAIN_NAMES = {
     "1": "Ethereum",
@@ -489,6 +490,96 @@ def print_report(conn: sqlite3.Connection, opportunities: list[Opportunity], eth
     print("=" * 72)
 
 
+EXPLORER_BASE = {
+    "8453": "https://basescan.org/tx/",
+    "42161": "https://arbiscan.io/tx/",
+    "1": "https://etherscan.io/tx/",
+}
+
+
+def save_report(
+    conn: sqlite3.Connection,
+    opportunities: list[Opportunity],
+    eth_price_usd: float,
+    start_balance_wei: int,
+    duration_sec: int,
+    scan_interval_sec: int,
+) -> dict:
+    executed = [o for o in opportunities if o.status == "executed" and o.tx_hash]
+    rejected = [o for o in opportunities if o.status == "rejected"]
+    failed = [o for o in opportunities if o.status == "failed"]
+    total_gas_wei = sum(o.gas_spent_wei for o in executed)
+    total_gas_usd = sum(o.gas_spent_usd for o in executed)
+    final_balance_wei = int(rpc_call("1", "eth_getBalance", [WALLET, "latest"]), 16)
+
+    def trade_row(o: Opportunity) -> dict[str, Any]:
+        return {
+            "scan": o.scan,
+            "chain_id": o.chain,
+            "chain": CHAIN_NAMES.get(o.chain, o.chain),
+            "protocol": o.protocol,
+            "victim_swap_usd": o.victim_swap_usd,
+            "profit_share": o.profit_share,
+            "gross_profit_usd": round(o.gross_profit_usd, 4),
+            "gas_usd_estimate": o.gas_usd,
+            "net_profit_usd": round(o.net_profit_usd, 4),
+            "value_wei": o.value_wei,
+            "value_eth": round(o.value_wei / 1e18, 10),
+            "tx_id": o.tx_id,
+            "tx_hash": o.tx_hash,
+            "explorer_url": EXPLORER_BASE.get(o.chain, "") + o.tx_hash,
+            "gas_spent_wei": o.gas_spent_wei,
+            "gas_spent_usd": round(o.gas_spent_usd, 6),
+            "status": o.status,
+        }
+
+    report = {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "wallet": WALLET,
+        "eth_price_usd": round(eth_price_usd, 2),
+        "run": {
+            "duration_sec": duration_sec,
+            "scan_interval_sec": scan_interval_sec,
+            "scans_completed": max((o.scan for o in opportunities), default=0),
+        },
+        "summary": {
+            "opportunities_found": len(opportunities),
+            "executed_real_tx_hash": len(executed),
+            "rejected": len(rejected),
+            "failed": len(failed),
+            "total_gas_spend_wei": total_gas_wei,
+            "total_gas_spend_eth": round(total_gas_wei / 1e18, 10),
+            "total_gas_spend_usd": round(total_gas_usd, 6),
+            "starting_balance_wei": start_balance_wei,
+            "starting_balance_eth": round(start_balance_wei / 1e18, 10),
+            "starting_balance_usd": round(eth_to_usd(start_balance_wei, eth_price_usd), 4),
+            "remaining_balance_wei": final_balance_wei,
+            "remaining_balance_eth": round(final_balance_wei / 1e18, 10),
+            "remaining_balance_usd": round(eth_to_usd(final_balance_wei, eth_price_usd), 4),
+        },
+        "executed_trades": [trade_row(o) for o in executed],
+        "rejected_opportunities": [
+            {
+                "scan": o.scan,
+                "chain_id": o.chain,
+                "chain": CHAIN_NAMES.get(o.chain, o.chain),
+                "protocol": o.protocol,
+                "victim_swap_usd": o.victim_swap_usd,
+                "net_profit_usd": round(o.net_profit_usd, 4),
+                "reason": o.reason,
+            }
+            for o in rejected
+        ],
+        "failed_opportunities": [
+            {"scan": o.scan, "chain_id": o.chain, "protocol": o.protocol, "reason": o.reason, "tx_hash": o.tx_hash}
+            for o in failed
+        ],
+    }
+    REPORT_PATH.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Report saved: {REPORT_PATH}")
+    return report
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="TX Engine integrated auto-profit bot")
     parser.add_argument("--duration", type=int, default=300, help="total run time in seconds (default: 300)")
@@ -545,6 +636,7 @@ def main() -> None:
             time.sleep(sleep_for)
 
     print_report(conn, all_opps, eth_price_usd, start_balance_wei)
+    save_report(conn, all_opps, eth_price_usd, start_balance_wei, args.duration, args.scan_interval)
     conn.close()
 
 

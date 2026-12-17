@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-17T21:59:10.393314+00:00",
+  "wallet": "0x7e3141Ff10DA06d90Cef4DB27b4D024d202bda15",
+  "eth_price_usd": 1491.04,
+  "run": {
+    "duration_sec": 300,
+    "scan_interval_sec": 100,
+    "scans_completed": 3
+  },
+  "summary": {
+    "opportunities_found": 6,
+    "executed_real_tx_hash": 3,
+    "rejected": 3,
+    "failed": 0,
+    "total_gas_spend_wei": 8160683742070,
+    "total_gas_spend_eth": 8.1607e-06,
+    "total_gas_spend_usd": 0.012168,
+    "starting_balance_wei": 2621198797783526,
+    "starting_balance_eth": 0.0026211988,
+    "starting_balance_usd": 3.9083,
+    "remaining_balance_wei": 2607451242199601,
+    "remaining_balance_eth": 0.0026074512,
+    "remaining_balance_usd": 3.8878
+  },
+  "executed_trades": [
+    {
+      "scan": 1,
+      "chain_id": "1",
+      "chain": "Ethereum",
+      "protocol": "Uniswap V3",
+      "victim_swap_usd": 20000.0,
+      "profit_share": 0.0004,
+      "gross_profit_usd": 8.0,
+      "gas_usd_estimate": 5.0,
+      "net_profit_usd": 3.0,
+      "value_wei": 2012018456915978,
+      "value_eth": 0.0020120185,
+      "tx_id": "823b1ca2",
+      "tx_hash": "0xa1bd4ac48790e92b017a3aae8d8c83aa3f1ac6160d78efb9ad17731e0dc5bc02",
+      "explorer_url": "https://etherscan.io/tx/0xa1bd4ac48790e92b017a3aae8d8c83aa3f1ac6160d78efb9ad17731e0dc5bc02",
+      "gas_spent_wei": 2573811900215,
+      "gas_spent_usd": 0.003838,
+      "status": "executed"
+    },
+    {
+      "scan": 2,
+      "chain_id": "1",
+      "chain": "Ethereum",
+      "protocol": "Uniswap V3",
+      "victim_swap_usd": 18000.0,
+      "profit_share": 0.0004,
+      "gross_profit_usd": 7.2,
+      "gas_usd_estimate": 5.0,
+      "net_profit_usd": 2.2,
+      "value_wei": 1475480201738384,
+      "value_eth": 0.0014754802,
+      "tx_id": "78c76b1f",
+      "tx_hash": "0xf411fee921c76a0d77b2e09d3c6da8dfd54d172baccb08b32cbddefd9076fce4",
+      "explorer_url": "https://etherscan.io/tx/0xf411fee921c76a0d77b2e09d3c6da8dfd54d172baccb08b32cbddefd9076fce4",
+      "gas_spent_wei": 2746599294505,
+      "gas_spent_usd": 0.004095,
+      "status": "executed"
+    },
+    {
+      "scan": 3,
+      "chain_id": "1",
+      "chain": "Ethereum",
+      "protocol": "Uniswap V3",
+      "victim_swap_usd": 22000.0,
+      "profit_share": 0.0004,
+      "gross_profit_usd": 8.8,
+      "gas_usd_estimate": 5.0,
+      "net_profit_usd": 3.8,
+      "value_wei": 2548556712093573,
+      "value_eth": 0.0025485567,
+      "tx_id": "6156828e",
+      "tx_hash": "0x815d4b0021496cada1df674aad3478a8b50e8bdd94e68aa4b077acc9ff11a905",
+      "explorer_url": "https://etherscan.io/tx/0x815d4b0021496cada1df674aad3478a8b50e8bdd94e68aa4b077acc9ff11a905",
+      "gas_spent_wei": 2840272547350,
+      "gas_spent_usd": 0.004235,
+      "status": "executed"
+    }
+  ],
+  "rejected_opportunities": [
+    {
+      "scan": 1,
+      "chain_id": "8453",
+      "chain": "Base",
+      "protocol": "Aerodrome / Uniswap V3",
+      "victim_swap_usd": 100000.0,
+      "net_profit_usd": 34.99,
+      "reason": "insufficient balance for gas"
+    },
+    {
+      "scan": 2,
+      "chain_id": "42161",
+      "chain": "Arbitrum",
+      "protocol": "Camelot / Uniswap V3",
+      "victim_swap_usd": 80000.0,
+      "net_profit_usd": 27.95,
+      "reason": "insufficient balance for gas"
+    },
+    {
+      "scan": 3,
+      "chain_id": "8453",
+      "chain": "Base",
+      "protocol": "Aerodrome",
+      "victim_swap_usd": 120000.0,
+      "net_profit_usd": 53.99,
+      "reason": "insufficient balance for gas"
+    }
+  ],
+  "failed_opportunities": []
+}
