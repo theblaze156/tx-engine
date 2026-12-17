@@ -1,0 +1,21 @@
+services:
+  tx-engine:
+    build: .
+    image: tx-engine
+    container_name: tx-engine
+    ports:
+      - "8080:8080"
+    environment:
+      API_PORT: "8080"
+      ETH_PRIVATE_KEY: "${ETH_PRIVATE_KEY:-}"
+      ETH_RPC: "${ETH_RPC:-https://ethereum-rpc.publicnode.com}"
+      BASE_RPC: "${BASE_RPC:-https://base-rpc.publicnode.com}"
+      ARB_RPC: "${ARB_RPC:-https://arb1.arbitrum.io/rpc}"
+    volumes:
+      - tx_engine_data:/root/tx_engine
+      - tx_engine_backups:/root/tx_engine_backups
+    restart: unless-stopped
+
+volumes:
+  tx_engine_data:
+  tx_engine_backups:

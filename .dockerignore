@@ -1,0 +1,12 @@
+.git
+.github
+.env
+.eth_private_key
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.venv
+tx_engine.db*
+*.log
+watch_*

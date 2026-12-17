@@ -1,4 +1,4 @@
-name: CI
+name: Tests
 
 on:
   push:
@@ -23,6 +23,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
+          cache-dependency-path: requirements.txt
 
       - name: Install dependencies
         run: |
@@ -32,5 +33,5 @@ jobs:
       - name: Compile check
         run: python -m compileall -q .
 
-      - name: Run tests
+      - name: Run pytest
         run: pytest -q tests
