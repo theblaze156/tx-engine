@@ -1,0 +1,9 @@
+{                                                                          
+    "adapters": [                                                          
+        "1",                                                               
+        "8453",                                                            
+        "42161"                                                            
+    ],                                                                     
+    "active_txs": 2,                                                       
+    "status": "running"                                                    
+}                                                                          

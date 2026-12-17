@@ -1,0 +1,16 @@
+{
+    "networks": [
+        {"type": "ethereum",  "rpc": "https://ethereum-rpc.publicnode.com"},
+        {"type": "base",      "rpc": "https://base-rpc.publicnode.com"},
+        {"type": "arbitrum",  "rpc": "https://arb1.arbitrum.io/rpc"},
+        {"type": "polygon",   "rpc": "https://polygon-bor-rpc.publicnode.com"},
+        {"type": "optimism",  "rpc": "https://optimism-rpc.publicnode.com"},
+        {"type": "avalanche", "rpc": "https://avalanche-c-chain-rpc.publicnode.com"},
+        {"type": "bnb",       "rpc": "https://bsc-rpc.publicnode.com"},
+        {"type": "fantom",    "rpc": "https://rpc.fantom.network"}
+    ],
+    "cleanup_interval_sec": 3600,
+    "max_active_txs": 5000,
+    "api_port": 8080,
+    "backup_interval_sec": 3600
+}
