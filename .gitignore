@@ -11,3 +11,9 @@ tx_engine.db-wal
 .eth_private_key
 watch_*
 *.log
+patch_*.py
+fix_*.py
+demo.html
+demo_*.json
+invoice.md
+simulation_report.json
