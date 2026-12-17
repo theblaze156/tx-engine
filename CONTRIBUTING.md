@@ -9,7 +9,7 @@ git clone https://github.com/theblaze156/tx-engine.git
 cd tx-engine
 python3 -m venv .venv
 source .venv/bin/activate
-pip install aiohttp pytest
+pip install -r requirements.txt pytest
 ```
 
 Copy `.env.example` to `.env` and add a test private key plus RPC endpoints. Never commit `.env`, private keys or database files.
