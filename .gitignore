@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+tx_engine.db
+tx_engine.db-shm
+tx_engine.db-wal
+*.db
+*.db-shm
+*.db-wal
+.env
+.eth_private_key
+watch_*
+*.log
